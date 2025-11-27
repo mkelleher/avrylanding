@@ -1,0 +1,432 @@
+/* Avry Landing Page Styles - Fintech Aesthetic */
+
+/* Color Variables - Professional Fintech Palette */
+:root {
+  --fintech-primary: #0066FF;
+  --fintech-primary-dark: #0052CC;
+  --fintech-primary-light: #3385FF;
+  --fintech-accent: #0066FF;
+  --fintech-text: #1A1A1A;
+  --fintech-text-secondary: #666666;
+  --fintech-text-muted: #999999;
+  --fintech-bg: #FFFFFF;
+  --fintech-bg-light: #F8F9FA;
+  --fintech-bg-stats: #F5F7FA;
+  --fintech-border: #E5E7EB;
+  --fintech-shadow: rgba(0, 0, 0, 0.08);
+  --fintech-shadow-hover: rgba(0, 0, 0, 0.12);
+}
+
+.landing-page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  color: var(--fintech-text);
+  background: var(--fintech-bg);
+}
+
+/* Hero Section */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 120px 24px 80px;
+  background: var(--fintech-bg);
+}
+
+.hero-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 580px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--fintech-text);
+  margin: 0 0 24px 0;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--fintech-text-secondary);
+  margin: 0 0 40px 0;
+}
+
+.hero-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.email-input {
+  flex: 1;
+  height: 56px;
+  font-size: 1rem;
+  border: 2px solid var(--fintech-border);
+  border-radius: 8px;
+  padding: 0 20px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.email-input:focus {
+  border-color: var(--fintech-primary);
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
+  outline: none;
+}
+
+.cta-button {
+  height: 56px;
+  padding: 0 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: var(--fintech-primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  white-space: nowrap;
+}
+
+.cta-button:hover {
+  background: var(--fintech-primary-dark);
+  transform: translateY(-1px);
+}
+
+.cta-button:active {
+  transform: translateY(0);
+}
+
+.cta-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.reassurance-text {
+  font-size: 0.875rem;
+  color: var(--fintech-text-muted);
+  margin: 0;
+}
+
+/* Video Placeholder */
+.hero-video {
+  position: relative;
+}
+
+.video-placeholder {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--fintech-border);
+  padding: 40px;
+  transition: box-shadow 0.3s ease;
+}
+
+.video-placeholder:hover {
+  box-shadow: 0 8px 24px var(--fintech-shadow-hover);
+}
+
+.video-icon {
+  color: var(--fintech-primary);
+  margin-bottom: 16px;
+  opacity: 0.8;
+}
+
+.video-text {
+  font-size: 1rem;
+  color: var(--fintech-text-secondary);
+  margin: 0;
+}
+
+/* Benefits Section */
+.benefits-section {
+  padding: 120px 24px;
+  background: var(--fintech-bg);
+}
+
+.benefits-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.benefit-card {
+  text-align: left;
+  padding: 32px;
+  background: var(--fintech-bg);
+  border: 1px solid var(--fintech-border);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px var(--fintech-shadow-hover);
+}
+
+.benefit-icon {
+  width: 56px;
+  height: 56px;
+  background: rgba(0, 102, 255, 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fintech-primary);
+  margin-bottom: 20px;
+}
+
+.benefit-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--fintech-text);
+  margin: 0 0 12px 0;
+}
+
+.benefit-description {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--fintech-text-secondary);
+  margin: 0;
+}
+
+/* Stats Section */
+.stats-section {
+  padding: 120px 24px;
+  background: var(--fintech-bg-stats);
+}
+
+.stats-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.stats-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--fintech-text);
+  margin: 0 0 80px 0;
+  letter-spacing: -0.01em;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+}
+
+.stat-card {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--fintech-primary);
+  margin: 0 0 16px 0;
+  letter-spacing: -0.02em;
+}
+
+.stat-label {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--fintech-text);
+  margin: 0 0 12px 0;
+  font-weight: 500;
+}
+
+.stat-supporting {
+  font-size: 0.875rem;
+  color: var(--fintech-text-muted);
+  margin: 0;
+  font-style: italic;
+}
+
+/* CTA Section */
+.cta-section {
+  padding: 120px 24px;
+  background: var(--fintech-bg);
+}
+
+.cta-container {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--fintech-text);
+  margin: 0 0 16px 0;
+  letter-spacing: -0.01em;
+}
+
+.cta-subtext {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--fintech-text-secondary);
+  margin: 0 0 40px 0;
+}
+
+.cta-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Footer */
+.footer {
+  padding: 40px 24px;
+  background: var(--fintech-bg);
+  border-top: 1px solid var(--fintech-border);
+}
+
+.footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-text {
+  font-size: 0.875rem;
+  color: var(--fintech-text-muted);
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-link {
+  font-size: 0.875rem;
+  color: var(--fintech-text-muted);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--fintech-primary);
+}
+
+.footer-divider {
+  color: var(--fintech-text-muted);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 3rem;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 100px 20px 60px;
+    min-height: auto;
+  }
+  
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  
+  .hero-title {
+    font-size: 2.25rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.125rem;
+  }
+  
+  .hero-form,
+  .cta-form {
+    flex-direction: column;
+  }
+  
+  .email-input,
+  .cta-button {
+    width: 100%;
+  }
+  
+  .benefits-section,
+  .stats-section,
+  .cta-section {
+    padding: 80px 20px;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .stats-heading {
+    font-size: 2rem;
+    margin-bottom: 48px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  
+  .stat-number {
+    font-size: 3rem;
+  }
+  
+  .cta-heading {
+    font-size: 2rem;
+  }
+  
+  .footer-container {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.875rem;
+  }
+  
+  .stat-number {
+    font-size: 2.5rem;
+  }
+  
+  .benefit-card {
+    padding: 24px;
+  }
+}
