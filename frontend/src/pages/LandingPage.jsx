@@ -62,6 +62,10 @@ const LandingPage = () => {
                 </Button>
               </form>
               
+              <p className="hero-benefit-text">
+                Secure your spot in the Avry beta and get commission-free offers for life as an early member.
+              </p>
+              
               <p className="reassurance-text">
                 No spam. Early access only.
               </p>
