@@ -115,6 +115,14 @@
   cursor: not-allowed;
 }
 
+.hero-benefit-text {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--fintech-text-secondary);
+  margin: 16px 0 8px 0;
+  font-weight: 500;
+}
+
 .reassurance-text {
   font-size: 0.875rem;
   color: var(--fintech-text-muted);
